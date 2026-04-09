@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    width: 400px;
+}
+li {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+li:nth-child(even) {
+    background-color: #6bb3ff;
+}
+li:nth-child(odd) {
+    background-color: #cbe4ff;
+}
+.done {
+    background-color: #d3d3d3 !important;
+    text-decoration: line-through;
+    color: #555;
+}
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icon {
+    font-size: 18px;
+}
+.delete {
+    color: red;
+    cursor: pointer;
+    font-weight: bold;
+} 

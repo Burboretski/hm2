@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+.box {
+    width: 800px;
+    margin: 40px auto;
+    background: #e6e6e6;
+    padding: 30px;
+    border-radius: 6px;
+}
+h1 {
+    margin: 0;
+    font-size: 28px;
+}
+.phonetic {
+    color: #555;
+    margin: 5px 0 15px;
+}
+dt {
+    font-style: italic;
+    margin-top: 20px;
+}
+dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+.example {
+    color: gray;
+    margin-left: 10px;
+}
+.synonyms {
+    color: #5a3ec8;
+}
